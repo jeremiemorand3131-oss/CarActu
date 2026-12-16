@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img">
+  <title>Voiture électrique branchée à une borne de recharge</title>
+  <rect width="800" height="400" fill="#e7f6ef"/>
+  <rect y="300" width="800" height="100" fill="#b9d8c9"/>
+  <g transform="translate(560 130)">
+    <rect width="90" height="170" rx="12" fill="#1f7a5a"/>
+    <rect x="15" y="20" width="60" height="45" rx="6" fill="#c8f2df"/>
+    <path d="M48 28 L36 46 L46 46 L40 60 L56 40 L46 40 Z" fill="#1f7a5a"/>
+  </g>
+  <path d="M560 230 Q500 300 470 250" stroke="#222" stroke-width="7" fill="none"/>
+  <g transform="translate(80 170)">
+    <path d="M10 100 L30 60 Q50 30 120 26 L260 24 Q330 26 370 60 L400 70 Q420 76 420 100 L420 115 L10 115 Z" fill="#2b8fd6"/>
+    <path d="M135 34 L250 32 Q300 34 330 60 L120 60 Q122 44 135 34 Z" fill="#d6eefa"/>
+    <circle cx="100" cy="115" r="30" fill="#111"/><circle cx="100" cy="115" r="12" fill="#ccc"/>
+    <circle cx="330" cy="115" r="30" fill="#111"/><circle cx="330" cy="115" r="12" fill="#ccc"/>
+  </g>
+</svg>
