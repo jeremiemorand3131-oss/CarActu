@@ -222,6 +222,31 @@ footer {
   font-size: 20px;
 }
 
+.ford-photos {
+  flex-shrink: 0;
+}
+
+.ford-photos img {
+  display: block;
+}
+
+.ford-photos .jaune {
+  object-position: 29% 50%;
+}
+
+.ford-photos .bleue {
+  display: none;
+  object-position: 46% 50%;
+}
+
+.ford-photos:hover .jaune {
+  display: none;
+}
+
+.ford-photos:hover .bleue {
+  display: block;
+}
+
 .frise {
   padding: 0 20px 20px 100px;
 }
