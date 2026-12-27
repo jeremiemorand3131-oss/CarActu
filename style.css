@@ -222,6 +222,10 @@ footer {
   font-size: 20px;
 }
 
+.carte .byd {
+  object-position: 40% 50%;
+}
+
 .ford-photos {
   flex-shrink: 0;
 }
